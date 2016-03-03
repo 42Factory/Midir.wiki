@@ -1,4 +1,4 @@
 Welcome to the Midir wiki!
 
 
-# I want to use my own Thingspeak Server
+[I want to use my own Thingspeak Server](https://github.com/42Factory/Midir/wiki/I-want-to-use-my-own-Thingspeak-Server)
