@@ -33,4 +33,4 @@ Wait a few seconds and you should have this in the bottom console if the compila
 
 ![Compilation succeeded](http://img11.hostingpics.net/pics/656713Image005.png)
 
-Well done ! You can now edit the program and [**add your sensor to Midir**](https://github.com/42Factory/Midir/wiki/How-do-I-edit-the-program-on-the-Arduino-%3F) !
+Well done ! You can now edit the program and [**add your sensor to Midir**](https://github.com/42Factory/Midir/wiki/How-do-I-add-my-sensor-to-Midir-%3F) !
